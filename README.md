@@ -99,4 +99,3 @@ Bip Nav does not upload trip data. Trip history and a temporary debug log stay o
 Bug reports and device compatibility notes are welcome. Please avoid posting logs that contain street names or other personal information.
 
 No license is included yet. Until a license is added, GitHub's default copyright rules apply and reuse or redistribution is not granted. Please contact the author before reusing project code or assets.
-
